@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Runner — Jeu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <div class="hud">
+      <div class="hud-item">
+        <span class="hud-label">Score</span>
+        <span class="hud-value" id="score">0</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Record</span>
+        <span class="hud-value" id="high-score">0</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Vitesse</span>
+        <span class="hud-value" id="speed">1x</span>
+      </div>
+    </div>
+
+    <div class="canvas-container">
+      <canvas id="game-canvas"></canvas>
+
+      <div class="overlay hidden" id="start-overlay">
+      <h2>Prêt ?</h2>
+      <p>Appuie sur <kbd>Espace</kbd> ou clique pour commencer</p>
+    </div>
+
+    <div class="overlay hidden" id="gameover-overlay">
+      <h2 class="gameover-title">GAME OVER</h2>
+      <p class="final-score">Score : <span id="final-score">0</span></p>
+      <p class="new-record hidden" id="new-record">Nouveau record !</p>
+      <div class="overlay-buttons">
+        <button class="btn-action" id="btn-retry">Rejouer</button>
+        <a href="index.html" class="btn-action btn-secondary">Menu</a>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/collision.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/obstacles.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
